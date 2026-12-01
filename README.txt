@@ -3,9 +3,9 @@ Cena za m² mieszkań: Warszawa, Kraków, Wrocław, Gdańsk (Kaggle: Apartment P
 
 Próba: 270 mieszkań obecnych w ogłoszeniach na koniec 4 kwartałów (IX 2023, XII 2023, III 2024, VI 2024),
 z tą samą powierzchnią i znanym typem budynku. Te same mieszkania we wszystkich analizach:
-  ANOVA wieloczynnikowa (miasto × typ budynku) – III kw. 2023
+  ANOVA wieloczynnikowa (miasto × typ budynku) – I kw. 2024
   ANOVA z powtarzanymi pomiarami (kwartał × miasto) – 4 kwartały
-  ANCOVA (miasto, typ budynku, odległość od centrum) – II kw. 2024
+  ANCOVA (miasto, typ budynku, odległość od centrum) – I kw. 2024
 
 Pliki:
   raport.pdf / raport.html   – sprawozdanie
